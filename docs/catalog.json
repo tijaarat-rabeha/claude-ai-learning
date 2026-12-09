@@ -138,6 +138,46 @@
       "title": "Never chase a payment again",
       "tag": "/payment-chaser",
       "summary": "The Payment Chaser agent. Paid."
+    },
+    "28": {
+      "title": "Your sales report, every Monday",
+      "tag": "/sales-report",
+      "summary": "The Weekly Sales Report agent. Paid."
+    },
+    "29": {
+      "title": "Know when rivals change prices",
+      "tag": "/price-watch",
+      "summary": "The Price Watch agent. Paid."
+    },
+    "30": {
+      "title": "Build your own agent today",
+      "tag": "/my-agent",
+      "summary": "Agent challenge. Paid."
+    },
+    "31": {
+      "title": "Walk into every meeting fully prepared",
+      "tag": "/meeting-prep",
+      "summary": "The Meeting Prep agent. Paid."
+    },
+    "32": {
+      "title": "Invoices logged while you sleep",
+      "tag": "/receipt-log",
+      "summary": "The Receipt Organiser agent. Paid."
+    },
+    "33": {
+      "title": "An agent that knows your rules",
+      "tag": "/quote-agent",
+      "summary": "Skills inside agents. Paid."
+    },
+    "34": {
+      "title": "Two small agents beat one big one",
+      "tag": "/two-agents",
+      "summary": "Chaining agents. Paid."
+    },
+    "35": {
+      "title": "Next week's posts, planned for you",
+      "tag": "/content-plan",
+      "summary": "The Content Planner agent. Paid."
     }
   }
 }
