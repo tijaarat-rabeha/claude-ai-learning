@@ -178,6 +178,31 @@
       "title": "Next week's posts, planned for you",
       "tag": "/content-plan",
       "summary": "The Content Planner agent. Paid."
+    },
+    "36": {
+      "title": "Design a poster in 2 minutes",
+      "tag": "/design-poster",
+      "summary": "Claude Design. Free plan."
+    },
+    "37": {
+      "title": "Build your website and put it online",
+      "tag": "/my-website",
+      "summary": "Claude Design + free hosting."
+    },
+    "38": {
+      "title": "Turn your tool into a desktop app",
+      "tag": "/desktop-app",
+      "summary": "Install as app · Mac & Windows."
+    },
+    "39": {
+      "title": "Settings most people never open",
+      "tag": "/my-settings",
+      "summary": "Make Claude yours."
+    },
+    "40": {
+      "title": "Graduation: build your AI back office",
+      "tag": "/capstone",
+      "summary": "A brain, a crew and a manager."
     }
   }
 }
